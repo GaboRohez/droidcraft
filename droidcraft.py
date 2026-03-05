@@ -6,7 +6,7 @@ Bilingual Support: Java & Kotlin | MVVM Architecture
 
 Author: Gabo Rohez
 GitHub: @gabrohez
-Version: 1.3.2
+Version: 1.4.1
 """
 
 import os

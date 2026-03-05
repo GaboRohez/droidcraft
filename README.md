@@ -4,7 +4,7 @@
 
 Generate complete Android features with MVVM architecture in seconds. Supports Java & Kotlin, ViewBinding, and multiple architecture patterns.
 
-**Created by:** Gabo Rohez | **Version:** 1.3.2
+**Created by:** Gabo Rohez | **Version:** 1.4.1
 
 ---
 
@@ -25,19 +25,38 @@ Download [droidcraft.py](https://raw.githubusercontent.com/gabrohez/droidcraft/m
 
 ### Installation
 
+**Automated Install (Recommended):**
+
 ```bash
-# Install dependencies
+# Clone and install
+git clone https://github.com/gabrohez/droidcraft.git
+cd droidcraft
+bash install.sh
+```
+
+This will:
+- ✅ Install Python dependencies
+- ✅ Make `droidcraft` command globally available
+- ✅ Allow you to run it from any Android project
+
+**Manual Install:**
+
+```bash
+# Install dependencies only
 pip3 install questionary
 
-# Run DroidCraft
+# Run from the cloned directory
 python3 droidcraft.py
 ```
 
-### Create Alias (Optional)
+### Usage
 
 ```bash
-echo "alias droidcraft='python3 /path/to/droidcraft.py'" >> ~/.zshrc
-source ~/.zshrc
+# Navigate to your Android project
+cd /path/to/your/android-project
+
+# Run DroidCraft
+droidcraft
 ```
 
 ---

@@ -2,6 +2,26 @@
 
 All notable changes to DroidCraft will be documented in this file.
 
+## [1.4.1] - 2026-03-05
+
+### 🚀 Global Installation
+
+#### Enhanced install.sh
+- **Global command**: Installs `droidcraft` as a system-wide command
+- **Symlink creation**: Creates `/usr/local/bin/droidcraft` for easy access
+- **Fallback mechanism**: Automatically adds shell alias if symlink fails
+- **Shell detection**: Smart detection of zsh/bash for alias creation
+- **Run from anywhere**: Execute `droidcraft` from any Android project directory
+- **User-friendly**: Clear installation messages and usage instructions
+
+#### Benefits
+- No need to specify full path to `droidcraft.py`
+- Works instantly after installation
+- Compatible with all Android projects on your system
+- Professional CLI tool experience
+
+---
+
 ## [1.4.0] - 2026-03-05
 
 ### 🌐 Bilingual UI Support
